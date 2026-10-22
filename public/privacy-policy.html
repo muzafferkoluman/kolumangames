@@ -3,46 +3,211 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy | Koluman Games</title>
+  <title>Privacy Policy | Koluman Tech AB</title>
+  <meta name="description" content="Privacy Policy for Koluman Tech AB mobile games and applications across Google Play and digital platforms." />
   <style>
-    :root { color-scheme: dark; --bg: #0a0a0e; --surface: #151722; --border: rgba(255,255,255,.1); --text: #f8fafc; --muted: #b7c1d1; --accent: #4facfe; }
+    :root {
+      color-scheme: dark;
+      --bg: #0a0a0e;
+      --surface: #151722;
+      --surface-card: rgba(21, 23, 34, 0.95);
+      --border: rgba(255, 255, 255, 0.1);
+      --border-focus: rgba(79, 172, 254, 0.4);
+      --text: #f8fafc;
+      --muted: #b7c1d1;
+      --accent: #4facfe;
+      --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; font-family: Arial, sans-serif; line-height: 1.65; color: var(--text); background: radial-gradient(circle at 15% 10%, rgba(79,172,254,.16), transparent 32%), var(--bg); }
-    main { width: min(860px, calc(100% - 2rem)); margin: 0 auto; padding: 4rem 0; }
-    article { padding: clamp(1.5rem, 4vw, 3.5rem); border: 1px solid var(--border); border-radius: 20px; background: rgba(21,23,34,.9); }
-    h1 { margin-top: 0; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; }
-    h2 { margin-top: 2rem; font-size: 1.35rem; }
-    p, li { color: var(--muted); }
-    a { color: var(--accent); }
-    .updated { color: var(--muted); font-size: .95rem; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: radial-gradient(circle at 15% 10%, rgba(79, 172, 254, 0.12), transparent 40%),
+                  radial-gradient(circle at 85% 90%, rgba(0, 242, 254, 0.08), transparent 40%),
+                  var(--bg);
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      width: min(880px, 100%);
+      margin: 0 auto;
+    }
+    .back-nav {
+      margin-bottom: 1.5rem;
+    }
+    .back-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+    .back-nav a:hover {
+      color: var(--accent);
+    }
+    article {
+      padding: clamp(1.75rem, 5vw, 3.5rem);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--surface-card);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: clamp(2.2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 2.25rem;
+      margin-bottom: 0.75rem;
+      font-size: 1.4rem;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    h3 {
+      font-size: 1.1rem;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #e2e8f0;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    ul {
+      padding-left: 1.5rem;
+      margin: 0.75rem 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .package-id {
+      display: inline-block;
+      font-family: monospace;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0.15rem 0.45rem;
+      border-radius: 6px;
+      color: #e0e7ff;
+    }
+    .card-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin: 1rem 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: opacity 0.2s;
+    }
+    a:hover {
+      opacity: 0.85;
+    }
+    .contact-card {
+      background: rgba(79, 172, 254, 0.06);
+      border: 1px solid var(--border-focus);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1rem;
+    }
+    .contact-card p {
+      margin: 0.35rem 0;
+    }
   </style>
 </head>
 <body>
   <main>
+    <div class="back-nav">
+      <a href="/">← Return to Koluman Games</a>
+    </div>
+
     <article>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: September 19, 2026</p>
+      <p class="updated">Last Updated: October 22, 2026</p>
 
-      <p>Koluman Games (“we”, “us”, or “our”) operates the Valendor mobile game and the Koluman Games website. This Privacy Policy explains how information is handled when you use Valendor.</p>
+      <p><strong>Koluman Tech AB</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is dedicated to protecting the privacy rights of our users. This Privacy Policy explains how we handle information collected through our mobile games and applications across digital distribution platforms, including Google Play and Apple App Store.</p>
 
-      <h2>Information we collect</h2>
-      <p>Valendor does not require an account, sign-in, or submission of your name, email address, contacts, precise location, photos, or other personal information to play.</p>
-      <p>The current version of Valendor does not include advertising, in-app purchases, analytics, or a backend account system. Game preferences, such as audio settings, are stored locally on your device.</p>
+      <p>This Privacy Policy applies to all applications developed, published, or maintained by <strong>Koluman Tech AB</strong>, including but not limited to:</p>
+      <ul>
+        <li><strong>Cyber Escape of Zombies</strong> (<span class="package-id">Package ID: com.asbulak.cyberofescapezombies</span>)</li>
+        <li><strong>Valendor</strong> (<span class="package-id">Package ID: com.valendor.rts</span>)</li>
+        <li><strong>Viking Potato</strong> (<span class="package-id">Package ID: com.vikingpotato.survivor</span>)</li>
+      </ul>
 
-      <h2>Information processed by platform providers</h2>
-      <p>Google Play and your device manufacturer may process technical, security, payment, or diagnostic information under their own privacy policies when you download or use an Android application. We do not control that processing. Please review the privacy policies of Google Play and your device provider for more information.</p>
+      <h2>1. Information Collection and Use</h2>
+      <p>Our games do not require personal account registration (such as name, personal email, or phone number) to play. We do not directly collect, harvest, or store personal identifiable information (PII) on our own servers.</p>
 
-      <h2>Children’s privacy</h2>
-      <p>Valendor is not directed toward collecting personal information from children. Because the game does not require an account or personal information to play, we do not knowingly collect personal information from children.</p>
+      <h2>2. Third-Party Services and Data Collection</h2>
+      <p>To support our game development, deliver functionality, and provide in-game advertisements, our games may integrate trusted third-party SDKs and service providers. These third parties may collect device information, including:</p>
+      <ul>
+        <li>Device Identifiers (such as Google Advertising ID / GAID, IDFA)</li>
+        <li>Device model, operating system version, and general network information</li>
+        <li>Gameplay analytics, crash logs, and diagnostic performance metrics</li>
+      </ul>
 
-      <h2>Data retention and deletion</h2>
-      <p>Local game preferences remain on your device until you clear the app’s data or uninstall the game. We do not maintain a Valendor user account or personal-data database to delete.</p>
+      <p>Common third-party providers used across our titles include:</p>
+      <div class="card-box">
+        <h3>Google AdMob &amp; Google Play Services</h3>
+        <p>Used for advertising and store integrity.</p>
+        <ul>
+          <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Google Advertising Policies: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a></li>
+        </ul>
+      </div>
 
-      <h2>Changes to this policy</h2>
-      <p>We may update this Privacy Policy when the game or its data practices change. The effective date above identifies the current version.</p>
+      <div class="card-box">
+        <h3>Unity Technologies (Unity Ads &amp; Unity Analytics)</h3>
+        <p>Used for game engine services, crash reporting, and in-game ads.</p>
+        <ul>
+          <li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+        </ul>
+      </div>
 
-      <h2>Contact</h2>
-      <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:privacy@koluman.se">privacy@koluman.se</a>.</p>
+      <h2>3. Children's Privacy (COPPA &amp; GDPR-K Compliance)</h2>
+      <p>Our games are designed for general audiences. We do not knowingly solicit or collect personally identifiable information from children under the age of 13 (or under 16 in the European Union). If you are a parent or guardian and believe that your child has provided personal information without your consent, please contact us immediately so we can promptly delete such information.</p>
+
+      <h2>4. Data Security</h2>
+      <p>We value your trust. Even though we do not maintain personal accounts, we ensure that integrated third-party SDKs follow industry-standard encryption protocols (such as HTTPS/TLS) to secure data transmission.</p>
+
+      <h2>5. User Rights and Data Deletion</h2>
+      <p>Depending on your region (such as under GDPR or CCPA), you have the right to request access to, correct, or request deletion of data collected by third-party advertising partners. You can reset or opt out of personalized advertisements directly through your device settings:</p>
+      <ul>
+        <li><strong>Android:</strong> Settings &gt; Google &gt; Ads &gt; Reset or Delete Advertising ID.</li>
+        <li><strong>iOS:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking &gt; Toggle off tracking.</li>
+      </ul>
+      <p>If you wish to submit a data deletion inquiry regarding any information handled in connection with our apps, you may contact us directly using the details below.</p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>We may update our Privacy Policy periodically to reflect changes in our games, technology, or legal requirements. Any modifications will be effective immediately upon posting the updated policy on this page.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have questions, feedback, or concerns regarding this Privacy Policy or any of our games, please contact us at:</p>
+      <div class="contact-card">
+        <p><strong>Entity:</strong> Koluman Tech AB</p>
+        <p><strong>Website:</strong> <a href="https://games.koluman.se/">https://games.koluman.se/</a></p>
+        <p><strong>Email:</strong> <a href="mailto:privacy@koluman.se">privacy@koluman.se</a></p>
+      </div>
     </article>
   </main>
 </body>
