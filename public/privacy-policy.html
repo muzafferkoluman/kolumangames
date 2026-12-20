@@ -144,7 +144,7 @@
 
     <article>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last Updated: December 11, 2026</p>
+      <p class="updated">Last Updated: December 20, 2026</p>
 
       <p><strong>Koluman Tech AB</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is dedicated to protecting the privacy rights of our users. This Privacy Policy explains how we handle information collected through our mobile games and applications across digital distribution platforms, including Google Play and Apple App Store.</p>
 
@@ -159,8 +159,22 @@
       </ul>
 
       <h2>1. Information Collection and Use</h2>
-      <p>Our games do not require personal account registration (such as name, personal email, or phone number) to play. We do not directly collect, harvest, or store personally identifiable information (PII) on our own servers.</p>
-      <p>We do not collect your name, email address, phone number, contacts, photos, or precise (GPS) location.</p>
+      <p>Our games do not require personal account registration (such as name, personal email, or phone number) to play. Except for the Valendor gameplay summary described below, we do not directly collect, harvest, or store data about players on our own servers.</p>
+      <p>We do not collect your real name, email address, phone number, contacts, photos, or precise (GPS) location.</p>
+
+      <h3 id="valendor-gameplay-summary">Valendor: gameplay summary</h3>
+      <p>Valendor sends a small gameplay summary to our own servers (Google Firebase, region europe-west3, Frankfurt) for every player. This is required to operate and maintain the game, and it is separate from the optional analytics and advertising choices described in Section 3.</p>
+      <p>What we receive:</p>
+      <ul>
+        <li>A random anonymous player ID created by Firebase Authentication (no email, phone number or password)</li>
+        <li>The player name you chose in the game, if any</li>
+        <li>App version and platform (Android or iOS)</li>
+        <li>First and last time you played, number of play sessions and total play time</li>
+        <li>Match summaries for your 20 most recent matches: mode, result, duration, chapter, civilization and map</li>
+        <li>Totals per result and per mode, and the campaign chapters you completed</li>
+      </ul>
+      <p>We use this information to see how many people play, find balance and difficulty problems, and keep the game running. We do not use it for advertising and we do not sell it. Data is protected in transit with HTTPS/TLS and requests are verified with Firebase App Check.</p>
+      <p>Retention and deletion: summaries are kept for as long as the player ID exists. To have your summary deleted, see <a href="#valendor-account-deletion">Valendor guest account and progress deletion</a> and add the player name shown in the game so we can find the record.</p>
 
       <h2>2. Third-Party Services and Data Collection</h2>
       <p>To deliver game features, show ads, and improve our games, we use trusted third-party SDKs and service providers. These services may collect the following data from your device:</p>
@@ -259,7 +273,7 @@
       <h3 id="valendor-account-deletion">Valendor guest account and progress deletion</h3>
       <p>To request deletion of your Valendor guest account and associated server-side progress, email <a href="mailto:privacy@koluman.se?subject=Valendor%20guest%20account%20deletion">privacy@koluman.se</a>. Tell us whether you play on Android or iOS. Please keep the game installed while we verify ownership. Do not send passwords, sign-in codes or session tokens.</p>
       <p>Koluman Tech AB will respond within 30 days. You can submit a request without opening the game. We may ask for information to verify ownership before deleting the account.</p>
-      <p>The request covers the guest sign-in record and any server-side campaign progress, multiplayer profile data, or cloud saves associated with that account. Campaign saves stored only on your device are managed separately in your device settings. We will confirm which records were deleted and tell you about any records we must retain, including why we retain them and for how long.</p>
+      <p>The request covers the guest sign-in record and any server-side campaign progress, multiplayer profile data, gameplay summaries, or cloud saves associated with that account. Campaign saves stored only on your device are managed separately in your device settings. We will confirm which records were deleted and tell you about any records we must retain, including why we retain them and for how long.</p>
 
       <h2>8. Changes to This Privacy Policy</h2>
       <p>We may update our Privacy Policy periodically to reflect changes in our games, technology, or legal requirements. Any modifications will be effective immediately upon posting the updated policy on this page.</p>
