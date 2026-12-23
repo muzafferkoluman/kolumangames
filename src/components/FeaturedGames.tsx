@@ -15,8 +15,9 @@ const games = [
     image: valendorImg,
     rating: "—",
     players: "Mobile RTS",
-    url: "#",
-    comingSoon: true,
+    url: "https://play.google.com/store/apps/details?id=com.valendor.rts",
+    appStoreUrl: "https://apps.apple.com/app/valendor/id6814181957",
+    comingSoon: false,
     featured: true
   },
   {
@@ -113,6 +114,21 @@ const FeaturedGames: React.FC = () => {
                 <button disabled className="btn" style={{ width: '100%', marginTop: '1.5rem', background: 'rgba(255,255,255,0.05)', color: 'var(--text-muted)', border: '1px dashed rgba(255,255,255,0.15)', cursor: 'not-allowed' }}>
                   {t('featured.comingSoon')}
                 </button>
+              ) : game.appStoreUrl ? (
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
+                  {[['App Store', game.appStoreUrl], ['Google Play', game.url]].map(([store, href]) => (
+                    <a
+                      key={store}
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-primary"
+                      style={{ flex: '1 1 8rem', display: 'flex', justifyContent: 'center', textDecoration: 'none' }}
+                    >
+                      {store}
+                    </a>
+                  ))}
+                </div>
               ) : (
                 <a
                   href={game.url}
