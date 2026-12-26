@@ -144,23 +144,23 @@
 
     <article>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last Updated: December 25, 2026</p>
+      <p class="updated">Last Updated: December 26, 2026</p>
 
       <p><strong>Koluman Tech AB</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is dedicated to protecting the privacy rights of our users. This Privacy Policy explains how we handle information collected through our mobile games and applications across digital distribution platforms, including Google Play and Apple App Store.</p>
 
       <p>This Privacy Policy applies to all applications developed, published, or maintained by <strong>Koluman Tech AB</strong>, including but not limited to:</p>
       <ul>
-        <li><strong>Cyber Escape of Zombies</strong> (<span class="package-id">Package ID: com.asbulak.cyberofescapezombies</span>)</li>
-        <li><strong>Valendor</strong> (<span class="package-id">Package ID: com.valendor.rts</span>)</li>
+        <li><strong>Cyber Escape: Zombie Runner</strong>, formerly Cyber Escape of Zombies (<span class="package-id">Package ID: com.asbulak.cyberofescapezombies</span>)</li>
+        <li><strong>Valendor: Medieval RTS</strong> (“Valendor”) (<span class="package-id">Package ID: com.valendor.rts</span>)</li>
         <li><strong>Viking Potato</strong> (<span class="package-id">Package ID: com.vikingpotato.survivor</span>)</li>
         <li><strong>King Saido</strong> (<span class="package-id">Package ID: com.asbulak.kingsaido</span>)</li>
         <li><strong>Fishiopian</strong> (<span class="package-id">Package ID: com.fishiopian.game</span>)</li>
-        <li><strong>Night Bite</strong> (<span class="package-id">Package ID: com.asbulak.nightbite</span>)</li>
+        <li><strong>Night Bite: Vampires &amp; Hunters</strong> (“Night Bite”) (<span class="package-id">Package ID: com.nightbite.action</span>)</li>
       </ul>
       <p><strong>BirdFX</strong>, our currency app, has <a href="/birdfx-privacy.html">its own privacy policy</a>, which applies instead of this one.</p>
 
       <h2>1. Information Collection and Use</h2>
-      <p>Our games do not require personal account registration (such as name, personal email, or phone number) to play. Except for the Valendor data described in this policy, we do not directly collect, harvest, or store data about players on our own servers.</p>
+      <p>Our games do not require personal account registration (such as name, personal email, or phone number) to play. Except for the Valendor data and the optional Night Bite account described in this policy, we do not directly collect, harvest, or store data about players on our own servers.</p>
       <p>We do not collect your real name, email address, phone number, contacts, photos, or precise (GPS) location.</p>
 
       <h3 id="valendor-gameplay-summary">Valendor: gameplay summary</h3>
@@ -191,6 +191,8 @@
         <li>App interactions (for example: levels played, buttons used, rewards claimed)</li>
         <li>Crash logs and diagnostic performance data</li>
         <li>In-app purchase history (product, date, and order status)</li>
+        <li>Game account ID and display name (only if you sign in to Google Play Games, Apple Game Center, or Sign in with Apple)</li>
+        <li>A randomly generated player ID and your IP address (online play in Night Bite)</li>
       </ul>
 
       <p>Not every service is used in every game. The services used across our titles are:</p>
@@ -216,8 +218,18 @@
       </div>
 
       <div class="card-box">
+        <h3>Firebase Authentication and Cloud Firestore</h3>
+        <p>Used in Night Bite for sign-in (Google Play Games or Apple) and cloud save. Google stores a player ID and your game progress on its servers until you delete them.</p>
+      </div>
+
+      <div class="card-box">
         <h3>Google Play Games Services</h3>
         <p>Used for optional sign-in, achievements, leaderboards, and cloud save. Your save data is stored by Google in your Google Play Games account.</p>
+      </div>
+
+      <div class="card-box">
+        <h3>Apple Game Center</h3>
+        <p>Used on iOS for optional sign-in in some of our titles. When you sign in, the game receives your Game Center player ID and display name from Apple. We do not store them on our servers.</p>
       </div>
 
       <div class="card-box">
@@ -231,13 +243,18 @@
       </div>
 
       <div class="card-box">
+        <h3>Unity Gaming Services (Authentication, Lobby, and Relay)</h3>
+        <p>Used in Night Bite for online play with friends and with other players found by matchmaking. When you search for a match, or host or join an internet room, Unity creates a randomly generated player ID (anonymous sign-in; no name, email, or password) and processes your IP address, approximate location, and technical connection data to run the room and pass game messages between the players.</p>
+      </div>
+
+      <div class="card-box">
         <h3>Unity Technologies (Unity Ads &amp; Unity Analytics)</h3>
         <p>Used in some of our titles for game engine services, crash reporting, and in-game ads.</p>
       </div>
 
-      <p><strong>Services used in Cyber Escape of Zombies:</strong> Google AdMob, Google User Messaging Platform, Google Analytics for Firebase, Firebase Crashlytics, Google Play Games Services, and Google Play Billing.</p>
+      <p><strong>Services used in Cyber Escape: Zombie Runner:</strong> Google AdMob (banner, interstitial, and optional rewarded ads), Google User Messaging Platform, Google Analytics for Firebase, Firebase Crashlytics, Google Play Billing / Apple In-App Purchase, and, for optional sign-in only, Google Play Games Services on Android or Apple Game Center on iOS. You can play without signing in. Your game progress is stored on your device. If you sign in on Android, it is also saved to your Google account (cloud save), your achievements are sent to Google Play Games, and your scores are sent to online leaderboards, where other players may see your Google Play Games name and score. On iOS there is no cloud save. On iOS, the game may ask for permission to track you before it shows ads; if you do not allow it, you still see ads, but they are not personalized with your advertising identifier. In regions where consent is required, analytics storage stays off until you give consent. To stop device clock changes from being used to claim rewards, the game asks a Google server for the current time; this request contains no game data and no player ID.</p>
 
-      <p id="valendor-services"><strong>Services used in Valendor:</strong></p>
+      <p id="valendor-services"><strong>Services used in Valendor: Medieval RTS:</strong></p>
       <ul>
         <li><strong>Google AdMob and Google User Messaging Platform</strong> (from version 1.0.7): ads appear only in the single-player campaign. A full-screen ad may be shown after some finished battles, and rewarded video ads play only when you choose to watch one. There are no ads in online multiplayer. Valendor does not use the Android advertising ID or the iOS advertising identifier (IDFA), and it does not ask for permission to track you on iOS. AdMob still receives other data, such as your IP address (approximate location), other device and app identifiers, app and ad interactions, and diagnostic data.</li>
         <li><strong>Google Analytics for Firebase</strong>: Android only, and only if you turn on usage data. It is off until you choose, and you can change your choice in Settings &gt; Privacy.</li>
@@ -246,9 +263,9 @@
       </ul>
       <p>Valendor has no in-app purchases. The single-player campaign can be played without an internet connection.</p>
 
-      <p><strong>Services used in King Saido:</strong> Google AdMob (optional rewarded ads only), Google User Messaging Platform, Google Play Billing, and RevenueCat. King Saido has no sign-in; your game progress is stored on your device (and may be included in your device backup). King Saido offers an optional monthly membership that renews automatically until you cancel it in your Google Play subscription settings.</p>
+      <p><strong>Services used in King Saido:</strong> Google AdMob (optional rewarded ads only), Google User Messaging Platform, Google Analytics for Firebase, Firebase Crashlytics, Google Play Billing / Apple In-App Purchase, RevenueCat, and, for optional sign-in only, Google Play Games Services on Android or Apple Game Center on iOS. Sign-in is optional: when you sign in, the game reads your player ID and display name from Google or Apple; they are not used for advertising, and King Saido does not use cloud save, so your game progress stays on your device (and may be included in your device backup). If you sign in, King Saido links your purchases in RevenueCat to a one-way hashed code made from your player ID (your player ID itself is not sent), so that purchases, membership rewards and one-time first-purchase offers are not delivered twice after you reinstall the game or change devices. To stop device clock changes from skipping timers, King Saido asks our own website (games.koluman.se) for the current time; this request sends no game data or identifiers, although, like any web request, our web server may briefly log your IP address. King Saido may show local reminder notifications (for example when energy is full); they are created on your device, send no data, and can be turned off in the game settings or the system settings. King Saido asks for your birth year on first start; it is stored only on your device. Players under 16 do not get personalized ads. Google Analytics for Firebase and Firebase Crashlytics run only for players aged 16 and over, and only with consent in regions where it is required. King Saido offers an optional monthly membership that renews automatically until you cancel it in your Google Play or Apple ID subscription settings.</p>
 
-      <p><strong>Services used in Night Bite:</strong> Google AdMob (optional rewarded ads only) and Google User Messaging Platform. Night Bite has no sign-in and no in-app purchases. Your game progress and settings are stored on your device (and may be included in your device backup).</p>
+      <p><strong>Services used in Night Bite: Vampires &amp; Hunters:</strong> Google AdMob (optional rewarded ads only), Google User Messaging Platform, Google Play Billing and RevenueCat (optional in-app purchases), and Unity Gaming Services (Authentication, Lobby, and Relay; only when you host or join an internet room). Night Bite can be played without an account and has no chat. If you are signed in to Google Play Games on your Android device, Night Bite signs you in automatically when it starts; on iOS you can choose Sign in with Apple. In both cases Firebase Authentication creates an account for you and Cloud Firestore (Google) stores a copy of your game progress, so that you can continue on another device. We receive a player ID and, if the platform gives it, your player name; we do not receive your password. In an online room, other players see your character and an automatic name such as “Player 2”. Your game progress and settings are stored on your device (and may be included in your device backup).</p>
 
       <p>Privacy policies of these providers:</p>
       <ul>
@@ -258,19 +275,20 @@
         <li>Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         <li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
         <li>RevenueCat Privacy Policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a></li>
+        <li>Apple Privacy Policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a></li>
       </ul>
 
       <h2>3. Advertising Consent</h2>
       <p>If you live in a region where consent is required (such as the EEA, the UK, or Switzerland), our games ask for your consent before showing personalized ads. If you do not give consent, you may still see non-personalized ads, and analytics data collection is limited.</p>
-      <p>You can change your choice at any time in the game settings (for example in Cyber Escape of Zombies: Settings &gt; Privacy Policy &gt; Ad Consent). In King Saido: Settings &gt; Ad Consent. In Night Bite: the Ad Consent button at the top of the game screen. In Valendor: Settings &gt; Privacy &gt; Ad privacy options, shown in regions where this choice is required.</p>
+      <p>You can change your choice at any time in the game settings (for example in Cyber Escape: Zombie Runner: Settings &gt; Privacy Policy &gt; Ad Consent). In King Saido: Settings &gt; Ad Consent. In Night Bite: pause the game, then touch Ad Consent (shown in regions where this choice is required). In Valendor: Settings &gt; Privacy &gt; Ad privacy options, shown in regions where this choice is required.</p>
 
       <h2>4. Children's Privacy (COPPA &amp; GDPR-K Compliance)</h2>
       <p>Our games are designed for general audiences. We do not knowingly solicit or collect personally identifiable information from children under the age of 13 (or under 16 in the European Union). If you are a parent or guardian and believe that your child has provided personal information without your consent, please contact us immediately so we can promptly delete such information.</p>
       <p>Valendor and King Saido are intended for players aged 13 and over.</p>
-      <p>Night Bite contains fantasy violence and blood, and is intended for players aged 16 and over.</p>
+      <p>Night Bite contains violence and blood, and is intended for players aged 16 and over, or for the higher age that the store shows for your region.</p>
 
       <h2>5. Data Security</h2>
-      <p>We value your trust. Even though we do not maintain personal accounts, we ensure that integrated third-party SDKs follow industry-standard encryption protocols (such as HTTPS/TLS) to secure data transmission.</p>
+      <p>We value your trust. Even though we do not maintain personal accounts (except the optional Night Bite account described in this policy), we ensure that integrated third-party SDKs follow industry-standard encryption protocols (such as HTTPS/TLS) to secure data transmission.</p>
 
       <h2>6. Data Retention</h2>
       <p>Data collected by third-party services is kept only as long as needed for the purposes described in this policy, according to the retention rules of each provider. Crash reports and analytics data are kept for a limited time and then deleted automatically.</p>
@@ -283,6 +301,7 @@
         <li><strong>iOS:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking &gt; Toggle off tracking.</li>
       </ul>
       <p>You can delete your game save data stored in Google Play Games at any time from your Google account settings.</p>
+      <p><strong>Night Bite account and cloud save:</strong> open the main menu, touch your player card, and choose “Delete account and cloud save”. The account and the saved progress on our cloud are deleted at once. If you no longer have the game, send an email to the address below.</p>
       <p>If you wish to submit a data deletion request, please email us at <a href="mailto:privacy@koluman.se">privacy@koluman.se</a>. Please include the name of the game and, if possible, your device type. We will answer within 30 days.</p>
 
       <h3 id="valendor-account-deletion">Valendor guest account and progress deletion</h3>
