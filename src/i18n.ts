@@ -30,6 +30,9 @@ const en = {
       newRelease: "Featured release"
     },
     games: {
+      rushiqo: "Rushiqo",
+      rushiqo_description: "Fifteen puzzles, a daily challenge and practice with Rushy. Play offline at your own pace.",
+      rushiqo_details: "About Rushiqo",
       space_war: "Space War",
       space_war_description: "Developed by my 14-year-old brother! Battle enemy fleets in deep space, dodge asteroid storms, and defend the galaxy.",
       valendor: "Valendor",
@@ -80,6 +83,9 @@ const tr = {
       newRelease: "Öne çıkan sürüm"
     },
     games: {
+      rushiqo: "Rushiqo",
+      rushiqo_description: "Rushy ile 15 bulmaca, günlük görev ve antrenman. Kendi hızında, çevrimdışı oyna.",
+      rushiqo_details: "Rushiqo hakkında",
       space_war: "Uzay Savaşı",
       space_war_description: "14 yaşındaki kardeşim tarafından geliştirildi! Derin uzayda düşman filolarıyla savaşın, asteroitleri aşın ve galaksiyi savunun.",
       valendor: "Valendor",
@@ -130,6 +136,9 @@ const sv = {
       newRelease: "Utvald release"
     },
     games: {
+      rushiqo: "Rushiqo",
+      rushiqo_description: "Femton pussel, en daglig utmaning och träning med Rushy. Spela offline i din egen takt.",
+      rushiqo_details: "Om Rushiqo",
       space_war: "Rymdkrig",
       space_war_description: "Utvecklat av min 14-åriga bror! Kämpa mot fientliga flottor i djupa rymden, undvik asteroider och försvara galaxen.",
       valendor: "Valendor",
@@ -180,6 +189,9 @@ const de = {
       newRelease: "Ausgewählte Veröffentlichung"
     },
     games: {
+      rushiqo: "Rushiqo",
+      rushiqo_description: "Fünfzehn Rätsel, eine tägliche Herausforderung und Training mit Rushy. Spiele offline in deinem Tempo.",
+      rushiqo_details: "Über Rushiqo",
       space_war: "Weltraumkrieg",
       space_war_description: "Entwickelt von meinem 14-jährigen Bruder! Kämpfe gegen feindliche Flotten im All, weiche Asteroiden aus und verteidige die Galaxie.",
       valendor: "Valendor",

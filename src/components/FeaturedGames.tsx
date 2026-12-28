@@ -6,7 +6,17 @@ import onlineFootballImg from '../assets/online-football.png';
 import valendorImg from '../assets/valendor.png';
 import cyberEscapeImg from '../assets/cyber-escape.jpg';
 
+
 const games = [
+  {
+    id: 'rushiqo',
+    titleKey: 'games.rushiqo',
+    categoryKey: 'games.categories.puzzle',
+    descriptionKey: 'games.rushiqo_description',
+    image: "/rushiqo/rushy.png",
+    detailUrl: '/rushiqo/',
+    comingSoon: true
+  },
   {
     id: 0,
     titleKey: "games.valendor",
@@ -99,6 +109,7 @@ const FeaturedGames: React.FC = () => {
               <h3 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>{t(game.titleKey)}</h3>
               {game.descriptionKey && <p style={{ color: 'var(--text-muted)', minHeight: '3.2rem', marginBottom: '1rem' }}>{t(game.descriptionKey)}</p>}
 
+              {game.detailUrl === undefined && (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', color: 'var(--text-muted)', fontSize: '0.875rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                   <Star size={16} color="#FFD700" fill="#FFD700" />
@@ -110,7 +121,12 @@ const FeaturedGames: React.FC = () => {
                 </div>
               </div>
 
-              {game.comingSoon ? (
+              )}
+              {game.detailUrl ? (
+                <a href={game.detailUrl} className="btn btn-primary" style={{ width: '100%', marginTop: '1.5rem' }}>
+                  {t('games.rushiqo_details')}
+                </a>
+              ) : game.comingSoon ? (
                 <button disabled className="btn" style={{ width: '100%', marginTop: '1.5rem', background: 'rgba(255,255,255,0.05)', color: 'var(--text-muted)', border: '1px dashed rgba(255,255,255,0.15)', cursor: 'not-allowed' }}>
                   {t('featured.comingSoon')}
                 </button>
